@@ -1,0 +1,11 @@
+Cycle,North,South,East,West,GreenSignal,Ambulance
+1,8,10,17,17,North,Yes
+2,3,12,19,19,East,No
+3,4,13,14,21,West,No
+4,6,15,15,16,West,No
+5,7,17,16,11,South,No
+6,8,12,17,11,East,No
+7,10,14,12,13,West,Yes
+8,12,15,14,8,West,Yes
+9,13,15,14,3,North,Yes
+10,8,15,14,4,South,No

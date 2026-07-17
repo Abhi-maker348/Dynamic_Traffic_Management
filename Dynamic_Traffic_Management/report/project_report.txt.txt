@@ -1,0 +1,28 @@
+PROJECT TITLE:
+AI Based Dynamic Traffic Management System Using UAV
+
+OBJECTIVE:
+To manage traffic dynamically using AI and UAV monitoring.
+
+MODULES:
+1. Traffic Environment
+2. UAV Monitor
+3. AI Controller
+4. Data Logging
+5. Traffic Analysis Graph
+
+WORKING:
+- UAV detects ambulance presence.
+- AI assigns green signal.
+- Traffic density is monitored.
+- Traffic is updated dynamically.
+- Results are saved into CSV.
+- Graph analysis is generated.
+
+OUTPUT:
+- Simulation Results CSV
+- Traffic Density Graph
+- Successful Traffic Management Simulation
+
+CONCLUSION:
+The system successfully prioritizes emergency vehicles and optimizes traffic flow using AI-based decision making.
